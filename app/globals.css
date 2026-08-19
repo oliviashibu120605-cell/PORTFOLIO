@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --dark-green: #12372a;
+  --green: #1f5b43;
+  --light-green: #dcebe3;
+  --cream: #f7f8f4;
+  --black: #111714;
+  --gray: #66716b;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--black);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.heading-font {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.nav-font {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.green-section {
+  background: var(--dark-green);
+}
+
+.soft-green {
+  background: var(--light-green);
+}
+
+.image-placeholder {
+  border: 2px dashed var(--green);
+  background: #eef5f0;
+}
+@custom-variant dark (&:where(.dark, .dark *));
+
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+
+.nav-link { color: #111714; font-size: .875rem; font-weight: 700; transition: color .2s ease; }
+.nav-link:hover, .nav-link.active { color: #1f5b43; }
+.dark .nav-link { color: #dcebe3; }
+.dark .nav-link:hover, .dark .nav-link.active { color: #9fc8b1; }
+.theme-toggle, .menu-button { display:flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:999px; border:1px solid #d5ddd8; color:#12372a; background:#f7f8f4; font-weight:700; cursor:pointer; transition:.2s; }
+.theme-toggle:hover, .menu-button:hover { transform:translateY(-1px); background:#dcebe3; }
+.dark .theme-toggle, .dark .menu-button { border-color:#385044; color:#dcebe3; background:#16271f; }
+.mobile-link { border-radius:10px; padding:12px; font-weight:700; color:#111714; }
+.mobile-link:hover { background:#dcebe3; color:#12372a; }
+.dark .mobile-link { color:#dcebe3; }
+.dark .mobile-link:hover { background:#193126; }
+.form-input { width:100%; margin-bottom:1rem; border:1px solid #e1e5e2; border-radius:.75rem; padding:.75rem 1rem; outline:none; background:white; color:#111714; }
+.form-input:focus { border-color:#1f5b43; box-shadow:0 0 0 3px rgba(31,91,67,.1); }
+.dark .form-input { border-color:#385044; background:#0d1712; color:#f4f7f5; }
+.scroll-top { position:fixed; right:24px; bottom:24px; z-index:60; width:46px; height:46px; border:0; border-radius:50%; background:#12372a; color:white; font-size:1.25rem; font-weight:800; box-shadow:0 8px 25px rgba(0,0,0,.2); cursor:pointer; }
